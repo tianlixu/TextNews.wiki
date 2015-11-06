@@ -7,3 +7,9 @@ Todo:
 * 3. read news in Emacs
 * 4. read news in Kindle
 * 5. any other?
+
+
+Development environment setup:
+1. install python31. 
+2. intall bs4 for python1. 
+   **sudo apt-get install python3-bs4**
