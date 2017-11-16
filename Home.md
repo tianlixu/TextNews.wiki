@@ -13,3 +13,6 @@ Development environment setup:
 1. install python31. 
 2. intall bs4 for python1. 
    **sudo apt-get install python3-bs4**
+
+Here is a screenshot:
+http://tianlixu.github.io/try/2015/11/06/text-news.html
